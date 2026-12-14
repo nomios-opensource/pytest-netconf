@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/nomios-opensource/pytest-netconf/compare/v0.2.0...v0.2.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* update dependencies ([b6cf9e2](https://github.com/nomios-opensource/pytest-netconf/commit/b6cf9e22cd4d7089d448dd35106294f51a05e7c7))
+
 ## [0.2.0](https://github.com/nomios-opensource/pytest-netconf/compare/v0.1.1...v0.2.0) (2025-11-03)
 
 
