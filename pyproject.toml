@@ -26,6 +26,8 @@ pytest = "^8.3.2"
 ncclient = "^0.6.15 || ^0.7.0"
 pytest-rerunfailures = "^14.0"
 scrapli-netconf = "^2024.7.30 || ^2025.0.0"
+# scrapli 2026+ is a rewrite without AsyncDriver; scrapli-netconf doesn't cap it
+scrapli = ">=2022.7.30,<2026"
 netconf-client = "^3.1.1"
 coverage = "^7.6.1"
 
