@@ -33,7 +33,7 @@ coverage = "^7.6.1"
 addopts = "--reruns 1 -vv"
 
 [tool.poetry.dependencies]
-python = "^3.9"
+python = "^3.10"
 paramiko = "^3.4.0"
 
 [build-system]
